@@ -37,25 +37,6 @@
 
 ---
 
-<h3 align="center">🐍 GitHub Contributions</h3>
-<div align="center">
-  <img src="https://raw.githubusercontent.com/GamerSebarmego/GamerSebarmego/output/snake.svg" alt="GitHub Contribution Snake">
-</div>
-
----
-
-<table align="center">
-<tr>
-<td align="center" width="100%">
-<h3>🎧 Music</h3>
-<p>Mi banda sonora mientras desarrollo.</p>
-<a href="https://music.youtube.com/playlist?list=PLYonEO6Dr2tk&si=Ldl1wSfqipQKVZgI&drli=1">
-<img src="https://img.shields.io/badge/YouTube_Music-Listen_now-FF0000?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="Listen on YouTube Music">
-</a>
-</td>
-</tr>
-</table>
-
 <div align="center">
 <sub>¡Gracias por visitarnos! · Sigue construyendo, sigue aprendiendo.</sub>
 <br>
