@@ -37,6 +37,13 @@
 
 ---
 
+<h3 align="center">🐍 GitHub Contributions</h3>
+<div align="center">
+  <img src="https://raw.githubusercontent.com/GamerSebarmego/GamerSebarmego/output/snake.svg" alt="GitHub Contribution Snake">
+</div>
+
+---
+
 <table align="center">
 <tr>
 <td align="center" width="100%">
